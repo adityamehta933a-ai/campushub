@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>My Test Website</title>
+
+  <!-- CSS Styling -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f4f4f4;
+      margin-top: 100px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Page Content -->
+  <h1>🎉 My First Vercel Test Site</h1>
+  <p>If you see this page, your deployment works!</p>
+
+  <!-- Button -->
+  <button onclick="showMessage()">Click Me</button>
+
+  <!-- Message Area -->
+  <p id="msg"></p>
+
+  <!-- JavaScript -->
+  <script>
+    function showMessage() {
+      document.getElementById("msg").innerText = "✅ JavaScript is working!";
+    }
+  </script>
+
+</body>
+
+</html>

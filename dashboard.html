@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadUser()">
+
+<div class="navbar">
+<h2 id="username"></h2>
+<a href="index.html">Logout</a>
+</div>
+
+<div class="dashboard">
+
+<a href="rides.html"><div class="card">🚗 Rides</div></a>
+<a href="marketplace.html"><div class="card">🛒 Marketplace</div></a>
+<a href="resources.html"><div class="card">📚 Resources</div></a>
+<a href="lostfound.html"><div class="card">🔍 Lost & Found</div></a>
+<a href="chat.html"><div class="card">💬 Chat</div></a>
+
+</div>
+
+<div class="earnings">
+Platform Earnings: ₹<span id="earnings">0</span>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
